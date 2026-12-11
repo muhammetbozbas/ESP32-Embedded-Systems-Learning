@@ -104,9 +104,4 @@ void app_main(void)
     );
 
     printf("Network is ready!\n");
-    vTaskDelay(pdMS_TO_TICKS(5000));
-
-    printf("Testing Wi-Fi disconnection...\n");
-
-    ESP_ERROR_CHECK(esp_wifi_disconnect());
 }
